@@ -1,0 +1,30 @@
+/* Neon Tide — page chrome around the cabinet. The game itself draws
+   everything on the canvas, so the screenshots are pure game pixels. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #05060f;
+  min-height: 100%;
+}
+#cabinet {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+  box-sizing: border-box;
+}
+#tide {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #0a0e2a;
+  border: 2px solid #1de9ff;
+  border-radius: 10px;
+  box-shadow: 0 0 42px rgba(29, 233, 255, 0.25);
+}
+#hint {
+  margin: 10px 0 0;
+  text-align: center;
+  color: #8fa3ff;
+  font: 14px/1.5 system-ui, sans-serif;
+  letter-spacing: 0.04em;
+}
